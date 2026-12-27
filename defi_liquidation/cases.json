@@ -1,0 +1,6 @@
+[
+  {"id": "P1", "asset": "ETH", "collateral": "10", "debt": "12000", "liquidation_threshold": "0.825", "current_price": "1600"},
+  {"id": "P2", "asset": "BTC", "collateral": "0.5", "debt": "15000", "liquidation_threshold": "0.8", "current_price": "40000"},
+  {"id": "P3", "asset": "SOL", "collateral": "1000", "debt": "8000", "liquidation_threshold": "0.75", "current_price": "12"},
+  {"id": "P4", "asset": "LINK", "collateral": "2000", "debt": "9000", "liquidation_threshold": "0.70", "current_price": "7"}
+]

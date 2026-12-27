@@ -1,0 +1,32 @@
+{
+  "handoffId": "ho_7f3c1a",
+  "taskId": "task_2026_12_27_001",
+  "idempotencyKey": "idem_9c1b2a",
+  "stateVersion": 4,
+  "fromAgent": "sender-agent-01",
+  "toAgent": "receiver-agent-07",
+  "lease": {
+    "holder": "receiver-agent-07",
+    "expiresAt": "2026-12-27T17:00:00Z"
+  },
+  "deadline": "2026-12-27T17:30:00Z",
+  "capabilities": ["read:artifacts", "write:result"],
+  "artifacts": [
+    {
+      "name": "input.json",
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "mediaType": "application/json"
+    }
+  ],
+  "checkpoint": {
+    "verified": true,
+    "lastSafeStep": 3
+  },
+  "status": "OFFERED",
+  "failure": null,
+  "recovery": {
+    "strategy": "read-before-write",
+    "maxAttempts": 2,
+    "deadline": "2026-12-27T17:15:00Z"
+  }
+}

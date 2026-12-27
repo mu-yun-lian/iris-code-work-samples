@@ -1,0 +1,40 @@
+[
+  {
+    "id": "C1",
+    "name": "Absent field",
+    "input": {"tx_hash": "0xaaa1", "log_index": 0, "block_number": 100},
+    "expected": {"status": "ABSENT", "field": "amount", "handling": "Quarantine; do not coerce to zero."}
+  },
+  {
+    "id": "C2",
+    "name": "Explicit null",
+    "input": {"tx_hash": "0xaaa2", "log_index": 0, "block_number": 100, "amount": null},
+    "expected": {"status": "NULL_VALUE", "field": "amount", "handling": "Report a null finding; keep the row out of totals."}
+  },
+  {
+    "id": "C3",
+    "name": "Truncated bytes",
+    "input": {"tx_hash": "0xaaa3", "log_index": 0, "block_number": 100, "data": "0x1234"},
+    "expected": {"status": "TRUNCATED", "field": "data", "handling": "Reject the decoded value; do not right-pad it."}
+  },
+  {
+    "id": "C4",
+    "name": "Zero versus absent",
+    "input": {"tx_hash": "0xaaa4", "log_index": 0, "block_number": 100, "amount": 0},
+    "expected": {"status": "ZERO_VALUE", "field": "amount", "handling": "Treat zero as a valid observed value; it is not missing."}
+  },
+  {
+    "id": "C5",
+    "name": "Stale block",
+    "input": {"tx_hash": "0xaaa5", "log_index": 0, "block_number": 100},
+    "context": {"head_block": 120, "min_confirmations": 25},
+    "expected": {"status": "STALE", "field": "block_number", "handling": "Wait for confirmations or re-query; do not count yet."}
+  },
+  {
+    "id": "C6",
+    "name": "Duplicate log",
+    "input": {"tx_hash": "0xaaa6", "log_index": 2, "block_number": 100, "amount": 5},
+    "context": {"seen": [{"tx_hash": "0xaaa6", "log_index": 2}]},
+    "expected": {"status": "DUPLICATE", "field": "log_index", "handling": "Deduplicate on (tx_hash, log_index); count once."}
+  }
+]

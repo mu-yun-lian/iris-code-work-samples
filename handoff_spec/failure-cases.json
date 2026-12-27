@@ -1,0 +1,50 @@
+[
+  {
+    "id": "F1",
+    "name": "Missing context",
+    "code": "MISSING_CONTEXT",
+    "detection": "Required fields absent; artifact hash mismatch; receiver has no task state.",
+    "recovery": "Re-offer the same handoffId with missing fields and a higher stateVersion only after confirming no lease was taken. If execution started, stop, mark RECOVERING, and replay from the last checkpoint.",
+    "retry": "Same idempotencyKey; no new handoffId."
+  },
+  {
+    "id": "F2",
+    "name": "Duplicate execution",
+    "code": "IDEMPOTENCY_CONFLICT",
+    "detection": "Two leases or workers; same key with a different payload; duplicate side-effect record.",
+    "recovery": "Lease holder wins; other worker stops before new side effects. Record duplicate side effects as an incident; never silently discard.",
+    "retry": "Same key returns prior result; different payload with same key is rejected."
+  },
+  {
+    "id": "F3",
+    "name": "Stale or conflicting state",
+    "code": "STALE_VERSION",
+    "detection": "stateVersion lower than receiver's last accepted version; same version with different hash.",
+    "recovery": "Reject stale write; fetch latest state; merge only independently owned fields, otherwise fail with CONFLICT. No last-writer-wins.",
+    "retry": "Retry only after rebasing on the latest version."
+  },
+  {
+    "id": "F4",
+    "name": "Partial side effect",
+    "code": "PARTIAL_SIDE_EFFECT",
+    "detection": "Submit timeout with an execution record but no terminal result; missing idempotency result.",
+    "recovery": "Read the idempotency record before retrying. Return a completed result if present; otherwise mark RECOVERING and reconcile explicitly. Never blind-retry a non-idempotent action.",
+    "retry": "Read-before-write; retry only when the side effect is confirmed absent."
+  },
+  {
+    "id": "F5",
+    "name": "Authority or capability lost",
+    "code": "AUTHORITY_LOST",
+    "detection": "Authorization or capability check fails; permission expires before deadline.",
+    "recovery": "Stop before further side effects and return AUTHORITY_LOST. Re-offer only after authority is restored and re-validated, or mark FAILED.",
+    "retry": "No retry of an unauthorized action."
+  },
+  {
+    "id": "F6",
+    "name": "Unbounded wait",
+    "code": "DEADLINE_EXCEEDED",
+    "detection": "Missed heartbeat; deadline passed; RECOVERING older than expiry; retry budget exhausted.",
+    "recovery": "Mark FAILED or RECOVERING with a deadline, notify owner, expire/release lease. A silent worker must not hold the task forever.",
+    "retry": "Bounded retries only; then stop and escalate."
+  }
+]

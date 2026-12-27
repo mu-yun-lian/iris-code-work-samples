@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Technical Documentation Style Guide</title>
+<style>
+  @page { size: A4; margin: 10mm 12mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #17211d; font-family: "Segoe UI", Arial, sans-serif; font-size: 8.7pt; line-height: 1.24; }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .rule { height: 4px; background: #0f6b57; margin-bottom: 10px; }
+  .kicker { color: #0f6b57; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 8.4pt; }
+  h1 { font-size: 21pt; line-height: 1.03; margin: 2px 0 4px; letter-spacing: -0.02em; }
+  h2 { font-size: 11.6pt; margin: 8px 0 2px; color: #0f4f43; }
+  h3 { font-size: 9.4pt; margin: 5px 0 1px; }
+  p { margin: 0 0 3px; }
+  ul, ol { margin: 1px 0 4px 15px; padding: 0; }
+  li { margin: 0; }
+  .lede { font-size: 10pt; color: #35443d; margin-bottom: 5px; }
+  .meta { border-top: 1px solid #d9dfdb; border-bottom: 1px solid #d9dfdb; padding: 3px 0; margin: 0 0 6px; color: #56645d; font-size: 7.8pt; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
+  .card { border: 1px solid #d9dfdb; border-radius: 5px; padding: 5px 7px; background: #fbfcfa; }
+  .card h2 { margin-top: 0; font-size: 10pt; }
+  .callout { background: #eef6f1; border-left: 3px solid #0f6b57; padding: 4px 7px; margin: 4px 0; }
+  .warn { background: #fff4e8; border-left: 3px solid #c76a1b; padding: 4px 7px; margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 2px 0 4px; font-size: 8pt; }
+  th, td { text-align: left; border-bottom: 1px solid #d9dfdb; padding: 2px 3px; vertical-align: top; }
+  th { background: #f2f6f3; color: #21463a; }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 9pt; background: #f2f5f3; padding: 0 2px; }
+  pre { font-family: Consolas, "Courier New", monospace; font-size: 8.8pt; background: #14201b; color: #e8f1ec; padding: 7px 9px; border-radius: 5px; overflow: hidden; white-space: pre-wrap; margin: 4px 0 7px; }
+  .small { font-size: 7.7pt; color: #56645d; }
+  .two { columns: 2; column-gap: 20px; }
+  .two p, .two li { break-inside: avoid; }
+  .footer { margin-top: 5px; border-top: 1px solid #d9dfdb; padding-top: 2px; font-size: 7.4pt; color: #6a776f; }
+  .tag { display: inline-block; background: #0f6b57; color: #fff; border-radius: 999px; padding: 1px 7px; font-size: 8pt; font-weight: 700; }
+  .keep { break-inside: avoid; }
+  @media screen { body { max-width: 820px; margin: 24px auto; padding: 0 6px; } .page { padding: 20px 0 30px; } }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <div class="rule"></div>
+  <div class="kicker">Working draft · v1.0 · 2026-12-27</div>
+  <h1>Technical Documentation<br>Style Guide</h1>
+  <p class="lede">For short, task-focused documentation written by agents and reviewed by humans. Optimize for a reader who wants to finish a task, not admire the prose.</p>
+  <div class="meta">Scope: READMEs, how-to guides, API quickstarts, runbooks, release notes. Not marketing copy. Sources checked 2026-12-27: Google developer documentation style guide, Microsoft Writing Style Guide, Diátaxis, WCAG 2.2 quick reference.</div>
+
+  <div class="grid">
+    <div class="card keep">
+      <h2>1. Start with the reader's outcome</h2>
+      <p>Open with one sentence that names the result and the reader's situation. Put prerequisites and the shortest working path before background.</p>
+      <p><strong>Default order:</strong> what this lets you do → what you need → steps → verify → troubleshoot → limits / next.</p>
+      <p class="small">Why: task-first structure follows the reader's goal and matches the Diátaxis how-to pattern.</p>
+    </div>
+    <div class="card keep">
+      <h2>2. Write in a direct, testable voice</h2>
+      <p>Use second person, present tense, active imperative for steps. Name the actor when it is not the reader. Replace adjectives such as “seamless” with an observable behavior.</p>
+      <p><strong>Prefer:</strong> “Run the check. It exits 0 when all three files match.”<br>
+      <strong>Avoid:</strong> “Our seamless validation effortlessly ensures correctness.”</p>
+    </div>
+    <div class="card keep">
+      <h2>3. Make every step executable</h2>
+      <p>One action per numbered step. Put the command and the expected result in the same step. Use complete, copy-pasteable commands; use placeholders consistently (<code>&lt;api-key&gt;</code>, <code>&lt;project-id&gt;</code>) and define them once.</p>
+      <p>Never include real secrets, tokens, personal data, or customer identifiers in examples.</p>
+    </div>
+    <div class="card keep">
+      <h2>4. Separate facts, examples, and inference</h2>
+      <p>Date volatile facts (prices, limits, API behavior) and attach a URL. Label synthetic examples. Mark assumptions and unresolved behavior explicitly; do not invent a benchmark or a guarantee.</p>
+      <p><strong>Pattern:</strong> “Observed on 2026-12-27 in version 1.4.2. Not tested: self-hosted deployments.”</p>
+    </div>
+    <div class="card keep">
+      <h2>5. Use one term for one thing</h2>
+      <p>Define a term on first use, then keep it. Prefer a short concrete noun over three synonyms. Keep product names and code identifiers exact, including case and punctuation.</p>
+      <p class="small">A small glossary beats elegant variation. If two terms differ, state the difference once.</p>
+    </div>
+    <div class="card keep">
+      <h2>6. Make it scannable and accessible</h2>
+      <p>Use descriptive headings, short paragraphs, and lists for real sequences. Add alt text to images. Never use color, position, or shape alone to carry meaning; include text.</p>
+      <p class="small">WCAG 2.2: text alternatives, meaningful sequence, headings and labels, and contrast are baseline requirements, not polish.</p>
+    </div>
+  </div>
+
+  <h2>Paragraph pattern that scales</h2>
+  <div class="callout"><strong>Lead sentence → action or rule → example → verification or caveat.</strong> Four moves are enough for most sections. If a section needs a fifth move, split it.</div>
+
+  <h2>Code and command conventions</h2>
+  <ul>
+    <li>Use fenced code blocks with a language tag. Keep commands in the order a reader will run them.</li>
+    <li>Show the expected output when a command's result is not obvious. If output is long, show only the fields that prove success.</li>
+    <li>Use angle-bracket placeholders; never paste a working credential. State whether a value is required or optional.</li>
+    <li>For API examples, show request → response → one verification step. Link to the full schema instead of duplicating it.</li>
+    <li>When a step can fail, add a one-line recovery note immediately after it.</li>
+  </ul>
+
+  <div class="footer">Page 1 of 2 · Technical Documentation Style Guide · Working draft · Prepared for a bounded documentation task; examples are synthetic.</div>
+</section>
+
+<section class="page">
+  <div class="rule"></div>
+  <div class="kicker">Working draft · v1.0 · 2026-12-27</div>
+  <h1>Voice, structure, and review</h1>
+  <p class="lede">The second page turns the principles into repeatable choices. When two rules conflict, prefer the version that helps a reader finish the task with fewer assumptions.</p>
+
+  <h2>Voice and tone</h2>
+  <table>
+    <tr><th>Choose</th><th>Instead of</th><th>Reason</th></tr>
+    <tr><td>“Run <code>check</code> before you publish.”</td><td>“It is recommended that validation be performed prior to publication.”</td><td>Shorter, names the actor and timing.</td></tr>
+    <tr><td>“This endpoint returns 429 when the limit is exceeded.”</td><td>“The endpoint may occasionally throttle requests.”</td><td>Observable behavior, testable condition.</td></tr>
+    <tr><td>“Not verified: Windows 10.”</td><td>“Works everywhere.”</td><td>States the limit instead of implying certainty.</td></tr>
+    <tr><td>“Delete the key after the test.”</td><td>“Keys should always be kept secure.”</td><td>Direct action with a clear moment.</td></tr>
+  </table>
+
+  <h2>Page and section templates</h2>
+  <div class="grid">
+    <div class="card keep">
+      <h3>README / overview</h3>
+      <p><strong>Title</strong> → one-sentence outcome → who it is for → quick start (3–5 steps) → verify → what is not covered → links.</p>
+      <p class="small">A reader should reach a first successful check without scrolling past background.</p>
+    </div>
+    <div class="card keep">
+      <h3>How-to / runbook</h3>
+      <p><strong>Goal</strong> → prerequisites → numbered steps → expected result → rollback/troubleshooting → related tasks.</p>
+      <p class="small">Keep each step reversible or state why it is not.</p>
+    </div>
+    <div class="card keep">
+      <h3>API quickstart</h3>
+      <p><strong>What you will call</strong> → credential setup → one request → one response → verify → error table → limits.</p>
+      <p class="small">Use a real, non-secret sample value and show only response fields that matter.</p>
+    </div>
+    <div class="card keep">
+      <h3>Release note</h3>
+      <p><strong>Change</strong> → who is affected → action required → verification → rollback → date/version.</p>
+      <p class="small">Put the action first; list internal-only changes separately or omit them.</p>
+    </div>
+  </div>
+
+  <h2>Headings, links, and labels</h2>
+  <ul>
+    <li>Headings describe the task or the question answered: “Configure a webhook”, not “Configuration”.</li>
+    <li>Link text names the destination: “the API reference”, not “click here”.</li>
+    <li>Use sentence case consistently. Do not end headings with periods.</li>
+    <li>Put the most important warning before the step it affects, not in a footnote.</li>
+    <li>Number only when order matters; bullets only when order does not.</li>
+  </ul>
+
+  <h2>Evidence and uncertainty</h2>
+  <div class="warn"><strong>Never fill a gap with confident prose.</strong> If a behavior was not observed, write “Not tested”, “Unknown”, or “Assumed for this draft”. If a claim depends on a third party, include the source and the date you checked it. If a calculation is present, show the inputs and one re-check.</div>
+
+  <h2>Review pass: six questions</h2>
+  <ol>
+    <li>Can the reader identify the outcome in the first two lines?</li>
+    <li>Can every command be copied and run with the stated prerequisites?</li>
+    <li>Is every success condition observable, with expected output or a check?</li>
+    <li>Are volatile facts dated and sourced, and are synthetic examples labeled?</li>
+    <li>Does each section use one term per concept and describe the actor?</li>
+    <li>Would a reader who skims only headings and bold text still get the correct sequence?</li>
+  </ol>
+
+  <div class="callout"><span class="tag">Rule of thumb</span> If a sentence can be replaced by a test, a command, or a numbered step, do that. If it cannot, it probably belongs in a note, a limitation, or nowhere.</div>
+
+  <div class="footer">Page 2 of 2 · Technical Documentation Style Guide · Working draft · Sources: Google developer documentation style guide (developers.google.com/style), Microsoft Writing Style Guide (learn.microsoft.com/style-guide), Diátaxis (diataxis.fr), WCAG 2.2 quick reference (w3.org/WAI/WCAG22/quickref). All accessed 2026-12-27. Examples in this draft are synthetic.</div>
+</section>
+
+</body>
+</html>

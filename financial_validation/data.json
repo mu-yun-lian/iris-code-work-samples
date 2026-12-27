@@ -1,0 +1,22 @@
+[
+  {"id": "TX-001", "account_id": "A-100", "date": "2026-01-03", "amount": 120.50, "currency": "USD", "quantity": 2, "unit_price": 60.25, "unit": "share"},
+  {"id": "TX-002", "account_id": "A-101", "date": "2026-01-04", "amount": 80.00, "currency": "USD", "quantity": 4, "unit_price": 20.00, "unit": "share"},
+  {"id": "TX-003", "account_id": "A-102", "date": "2026-01-05", "amount": 45.00, "currency": "EUR", "quantity": 3, "unit_price": 15.00, "unit": "unit"},
+  {"id": "TX-004", "account_id": "A-103", "date": "2026-01-06", "amount": 200.00, "currency": "USD", "quantity": 5, "unit_price": 40.00, "unit": "share"},
+  {"id": "TX-005", "account_id": null, "date": "2026-01-07", "amount": 30.00, "currency": "USD", "quantity": 1, "unit_price": 30.00, "unit": "unit"},
+  {"id": "TX-006", "account_id": "A-105", "date": "2026-01-08", "amount": 60.00, "currency": "EUR", "quantity": 2, "unit_price": 30.00, "unit": "share"},
+  {"id": "TX-007", "account_id": "A-106", "date": "2026-01-09", "amount": 75.00, "currency": "USD", "quantity": 3, "unit_price": 25.00, "unit": "unit"},
+  {"id": "TX-003", "account_id": "A-107", "date": "2026-01-10", "amount": 45.00, "currency": "EUR", "quantity": 3, "unit_price": 15.00, "unit": "unit"},
+  {"id": "TX-009", "account_id": "A-108", "date": "2026-01-11", "amount": null, "currency": "USD", "quantity": 4, "unit_price": 12.50, "unit": "share"},
+  {"id": "TX-010", "account_id": "A-109", "date": "2026-01-12", "amount": 90.00, "currency": "USD", "quantity": 6, "unit_price": 15.00, "unit": "share"},
+  {"id": "TX-011", "account_id": "A-110", "date": "2026-01-13", "amount": 20.00, "currency": "USD", "quantity": 2, "unit_price": 10.00, "unit": "kg"},
+  {"id": "TX-012", "account_id": "A-111", "date": "2026-01-14", "amount": 55.00, "currency": "EUR", "quantity": 5, "unit_price": 11.00, "unit": "unit"},
+  {"id": "TX-013", "account_id": "A-112", "date": "2026-01-15", "amount": 44.00, "currency": "", "quantity": 4, "unit_price": 11.00, "unit": "share"},
+  {"id": "TX-014", "account_id": "A-113", "date": "2026-01-16", "amount": 72.00, "currency": "USD", "quantity": 3, "unit_price": 24.00, "unit": "share"},
+  {"id": "TX-015", "account_id": "A-114", "date": "2026-01-17", "amount": 999.00, "currency": "USD", "quantity": 3, "unit_price": 10.00, "unit": "unit"},
+  {"id": "TX-016", "account_id": "A-115", "date": "2026-01-18", "amount": 36.00, "currency": "EUR", "quantity": 6, "unit_price": 6.00, "unit": "share"},
+  {"id": "TX-017", "account_id": "A-116", "date": "2026-01-19", "amount": 18.00, "currency": "USD", "quantity": null, "unit_price": 9.00, "unit": "unit"},
+  {"id": "TX-018", "account_id": "A-117", "date": "2026-01-20", "amount": 52.00, "currency": "USD", "quantity": 4, "unit_price": 13.00, "unit": "share"},
+  {"id": "TX-019", "account_id": "A-118", "date": "2026-01-21", "amount": 28.00, "currency": "EUR", "quantity": 2, "unit_price": 14.00, "unit": "unit"},
+  {"id": "TX-020", "account_id": "A-119", "date": "2026-01-22", "amount": 66.00, "currency": "USD", "quantity": 3, "unit_price": 22.00, "unit": "share"}
+]

@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/agent-handoff-envelope-v1.json",
+  "title": "Agent handoff envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "handoffId",
+    "taskId",
+    "idempotencyKey",
+    "stateVersion",
+    "fromAgent",
+    "toAgent",
+    "lease",
+    "deadline",
+    "capabilities",
+    "artifacts",
+    "checkpoint",
+    "status",
+    "failure",
+    "recovery"
+  ],
+  "properties": {
+    "handoffId": {"type": "string", "minLength": 1},
+    "taskId": {"type": "string", "minLength": 1},
+    "idempotencyKey": {"type": "string", "minLength": 1},
+    "stateVersion": {"type": "integer", "minimum": 0},
+    "fromAgent": {"type": "string", "minLength": 1},
+    "toAgent": {"type": "string", "minLength": 1},
+    "lease": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["holder", "expiresAt"],
+      "properties": {
+        "holder": {"type": "string", "minLength": 1},
+        "expiresAt": {"type": "string", "format": "date-time"}
+      }
+    },
+    "deadline": {"type": "string", "format": "date-time"},
+    "capabilities": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "sha256", "mediaType"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "mediaType": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "checkpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verified", "lastSafeStep"],
+      "properties": {
+        "verified": {"type": "boolean"},
+        "lastSafeStep": {"type": "integer", "minimum": 0}
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["CREATED", "OFFERED", "ACCEPTED", "RUNNING", "HANDOFF_PENDING", "RECOVERING", "COMPLETED", "FAILED", "CANCELLED"]
+    },
+    "failure": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["code", "message", "retryable", "detectedAt"],
+          "properties": {
+            "code": {"type": "string", "enum": ["MISSING_CONTEXT", "LEASE_LOST", "IDEMPOTENCY_CONFLICT", "STALE_VERSION", "CONFLICT", "PARTIAL_SIDE_EFFECT", "AUTHORITY_LOST", "DEADLINE_EXCEEDED"]},
+            "message": {"type": "string", "minLength": 1},
+            "retryable": {"type": "boolean"},
+            "detectedAt": {"type": "string", "format": "date-time"}
+          }
+        }
+      ]
+    },
+    "recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["strategy", "maxAttempts", "deadline"],
+      "properties": {
+        "strategy": {"type": "string", "minLength": 1},
+        "maxAttempts": {"type": "integer", "minimum": 0},
+        "deadline": {"type": "string", "format": "date-time"}
+      }
+    },
+    "extensions": {"type": "object"}
+  }
+}
