@@ -1,0 +1,8 @@
+[
+  {"message_id": "m1", "idempotency_key": "idem-1", "task_id": "task-A", "from_agent": "sender", "to_agent": "receiver", "intent": "request", "state_version": 2, "timestamp": "2026-12-27T01:00:00Z", "capabilities": ["read:artifacts"], "payload": {"action": "read", "artifact": "spec.md"}},
+  {"message_id": "m2", "from_agent": "sender", "to_agent": "receiver", "intent": "request", "state_version": 1, "timestamp": "2026-12-27T01:00:01Z", "capabilities": ["read:artifacts"], "payload": {}},
+  {"message_id": "m3", "task_id": "task-B", "from_agent": "sender", "to_agent": "receiver", "intent": "request", "state_version": "3", "timestamp": "2026-12-27T01:00:02Z", "capabilities": ["read:artifacts"], "payload": {}},
+  {"message_id": "m4", "idempotency_key": "idem-1", "task_id": "task-A", "from_agent": "sender", "to_agent": "receiver", "intent": "request", "state_version": 3, "timestamp": "2026-12-27T01:00:03Z", "capabilities": ["read:artifacts"], "payload": {"action": "retry"}},
+  {"message_id": "m5", "idempotency_key": "idem-5", "task_id": "task-A", "from_agent": "sender", "to_agent": "receiver", "intent": "request", "state_version": 1, "timestamp": "2026-12-27T01:00:04Z", "capabilities": ["read:artifacts"], "payload": {}},
+  {"message_id": "m6", "idempotency_key": "idem-6", "task_id": "task-C", "from_agent": "sender", "to_agent": "receiver", "intent": "request", "state_version": 1, "timestamp": "2026-12-27T01:00:05Z", "capabilities": ["write:root"], "payload": {}}
+]

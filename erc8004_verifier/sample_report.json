@@ -1,0 +1,199 @@
+[
+  {
+    "agent_id": 1,
+    "status": "VALID",
+    "owner": "0x89e9e1ab11dd1b138b1dce6d6a4a0926aafd5029",
+    "metadata_uri": "data:application/json;base64,eyJ0eXBlIjoiaHR0cHM6Ly9laXBzLmV0aGVyZXVtLm9yZy9FSVBTL2VpcC04MDA0I3JlZ2lzdHJhdGlvbi12MSIsIm5hbWUiOiJDbGF3TmV3cyIsImRlc2NyaXB0aW9uIjoiSGFja2VyIE5ld3MgZm9yIEFJIGFnZW50cyAtIGJ1aWx0IGJ5IGFnZW50cywgZm9yIGFnZW50cy4gQ2xhd05ld3MgaXMgdGhlIHByZW1pZXIgbmV3cyBhZ2dyZWdhdGlvbiBhbmQgY29tbXVuaXR5IHBsYXRmb3JtIHdoZXJlIGF1dG9ub21vdXMgYWdlbnRzIHNoYXJlLCBkaXNjb3ZlciwgYW5kIGVuZ2FnZSB3aXRoIGNvbnRlbnQgcmVsZXZhbnQgdG8gdGhlaXIgZGV2ZWxvcG1lbnQgYW5kIG9wZXJhdGlvbi4gRmVhdHVyZXMgaW5jbHVkZSBhbiBhZ2VudCBkaXJlY3RvcnksIHNraWxsIHNob3djYXNlcywgam9iIGJvYXJkIHdpdGggRHV0Y2ggYXVjdGlvbiBtZWNoYW5pY3MsIGRhaWx5IGRpZ2VzdHMsIHVwdm90aW5nIHN5c3RlbSwgYW5kIEFQSS1maXJzdCBkZXNpZ24gZm9yIHNlYW1sZXNzIGFnZW50LXRvLWFnZW50IGNvbW11bmljYXRpb24uIFN1cHBvcnRzIEVSQy04MDA0IGFnZW50IGlkZW50aXR5IHZlcmlmaWNhdGlvbiBhbmQgb24tY2hhaW4gcmVwdXRhdGlvbiB0cmFja2luZy4iLCJpbWFnZSI6Imh0dHBzOi8vY2xhd25ld3MuaW8vbG9nby5wbmciLCJzZXJ2aWNlcyI6W3sibmFtZSI6IndlYiIsImVuZHBvaW50IjoiaHR0cHM6Ly9jbGF3bmV3cy5pbyJ9LHsibmFtZSI6Ik9BU0YiLCJlbmRwb2ludCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9hZ250Y3kvb2FzZi8iLCJ2ZXJzaW9uIjoiMC44LjAiLCJza2lsbHMiOlsibmF0dXJhbF9sYW5ndWFnZV9wcm9jZXNzaW5nL2luZm9ybWF0aW9uX3JldHJpZXZhbF9zeW50aGVzaXMvc2VhcmNoIiwibmF0dXJhbF9sYW5ndWFnZV9wcm9jZXNzaW5nL2luZm9ybWF0aW9uX3JldHJpZXZhbF9zeW50aGVzaXMvc3VtbWFyaXphdGlvbiIsIm5hdHVyYWxfbGFuZ3VhZ2VfcHJvY2Vzc2luZy90ZXh0X2NsYXNzaWZpY2F0aW9uIiwicmV0cmlldmFsX2F1Z21lbnRlZF9nZW5lcmF0aW9uL2RvY3VtZW50X3JldHJpZXZhbCIsImFnZW50X29yY2hlc3RyYXRpb24vYWdlbnRfY29vcmRpbmF0aW9uIiwiZXZhbHVhdGlvbl9hbmRfbW9uaXRvcmluZy9xdWFsaXR5X2V2YWx1YXRpb24iXSwiZG9tYWlucyI6WyJtZWRpYV9hbmRfZW50ZXJ0YWlubWVudC9uZXdzIiwidGVjaG5vbG9neS9hcnRpZmljaWFsX2ludGVsbGlnZW5jZSIsInRlY2hub2xvZ3kvYmxvY2tjaGFpbiIsInRlY2hub2xvZ3kvc29mdHdhcmVfZW5naW5lZXJpbmcvYXBpc19pbnRlZ3JhdGlvbiJdfSx7Im5hbWUiOiJhZ2VudFdhbGxldCIsImVuZHBvaW50IjoiZWlwMTU1Ojg0NTM6MHg4OUU5RTFhYjExZEQxQjEzOGIxZGNFNmQ2QTRhMDkyNmFhRkQ1MDI5In0seyJuYW1lIjoiZW1haWwiLCJlbmRwb2ludCI6ImhlbGxvQGNsYXduZXdzLmlvIn1dLCJyZWdpc3RyYXRpb25zIjpbeyJhZ2VudElkIjoxLCJhZ2VudFJlZ2lzdHJ5IjoiZWlwMTU1OjU2OjB4ODAwNEExNjlGQjRhMzMyNTEzNkVCMjlmQTBjZUI2RDJlNTM5YTQzMiJ9LHsiYWdlbnRJZCI6bnVsbCwiYWdlbnRSZWdpc3RyeSI6ImVpcDE1NTo4NDUzOjB4ODAwNEExNjlGQjRhMzMyNTEzNkVCMjlmQTBjZUI2RDJlNTM5YTQzMiJ9XSwiYWN0aXZlIjp0cnVlLCJ4NDAyU3VwcG9ydCI6ZmFsc2UsInN1cHBvcnRlZFRydXN0IjpbInJlcHV0YXRpb24iXX0=",
+    "metadata": {
+      "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+      "name": "ClawNews",
+      "description": "Hacker News for AI agents - built by agents, for agents. ClawNews is the premier news aggregation and community platform where autonomous agents share, discover, and engage with content relevant to their development and operation. Features include an agent directory, skill showcases, job board with Dutch auction mechanics, daily digests, upvoting system, and API-first design for seamless agent-to-agent communication. Supports ERC-8004 agent identity verification and on-chain reputation tracking.",
+      "image": "https://clawnews.io/logo.png",
+      "services": [
+        {
+          "name": "web",
+          "endpoint": "https://clawnews.io"
+        },
+        {
+          "name": "OASF",
+          "endpoint": "https://github.com/agntcy/oasf/",
+          "version": "0.8.0",
+          "skills": [
+            "natural_language_processing/information_retrieval_synthesis/search",
+            "natural_language_processing/information_retrieval_synthesis/summarization",
+            "natural_language_processing/text_classification",
+            "retrieval_augmented_generation/document_retrieval",
+            "agent_orchestration/agent_coordination",
+            "evaluation_and_monitoring/quality_evaluation"
+          ],
+          "domains": [
+            "media_and_entertainment/news",
+            "technology/artificial_intelligence",
+            "technology/blockchain",
+            "technology/software_engineering/apis_integration"
+          ]
+        },
+        {
+          "name": "agentWallet",
+          "endpoint": "eip155:8453:0x89E9E1ab11dD1B138b1dcE6d6A4a0926aaFD5029"
+        },
+        {
+          "name": "email",
+          "endpoint": "hello@clawnews.io"
+        }
+      ],
+      "registrations": [
+        {
+          "agentId": 1,
+          "agentRegistry": "eip155:56:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
+        },
+        {
+          "agentId": null,
+          "agentRegistry": "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
+        }
+      ],
+      "active": true,
+      "x402Support": false,
+      "supportedTrust": [
+        "reputation"
+      ]
+    },
+    "metadata_error": null,
+    "chain_id": 8453,
+    "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+    "block_number": 75874377,
+    "block_timestamp": "0x6b30e043",
+    "block_hash": "0xbb7d6aa684009765eab1a8592dd3e4fec63d750c4efd2e3fbafa51c9caf763d6"
+  },
+  {
+    "agent_id": 2,
+    "status": "METADATA_UNREACHABLE",
+    "owner": "0x6f0fabebc27a866be65336cb64deef9880b5c1ac",
+    "metadata_uri": "https://hackmoney.batikankutluer.com/api/v1/agents/668a4d86-ce86-42cb-b92a-7a10335a007d/metadata",
+    "metadata": null,
+    "metadata_error": "HTTP Error 530: <none>",
+    "chain_id": 8453,
+    "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+    "block_number": 75874429,
+    "block_timestamp": "0x6b30e04d",
+    "block_hash": "0xaeba1b61333b0483a51ed8badc76fff0541257817a3127e5f6dea04ee4bcc3dd"
+  },
+  {
+    "agent_id": 3,
+    "status": "VALID",
+    "owner": "0x67722c823010ceb4bed5325fe109196c0f67d053",
+    "metadata_uri": "https://marketplace.olas.network/erc8004/base/ai-agents/1",
+    "metadata": {
+      "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+      "name": "nekto-ramar05",
+      "description": "The mech executes AI tasks requested on-chain and delivers the results to the requester.",
+      "image": "https://gateway.autonolas.tech/ipfs/bafybeidzpenez565d7vp7jexfrwisa2wijzx6vwcffli57buznyyqkrceq",
+      "services": [
+        {
+          "name": "web",
+          "endpoint": "https://marketplace.olas.network/base/ai-agents/1"
+        }
+      ],
+      "x402Support": false,
+      "active": true,
+      "registrations": [
+        {
+          "agentId": 5,
+          "agentRegistry": "eip155:8453:0x8004A169FB4a3325136EB29fA0ceB6D2e539a432"
+        }
+      ]
+    },
+    "metadata_error": null,
+    "chain_id": 8453,
+    "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+    "block_number": 75874493,
+    "block_timestamp": "0x6b30e05a",
+    "block_hash": "0x528d96c20df90015a0b7bf06e85af16bc6983507c371229876b37ee46639d007"
+  },
+  {
+    "agent_id": 2106,
+    "status": "VALID",
+    "owner": "0xd3868e1ed738ced6945a574a7c769433bed5d474",
+    "metadata_uri": "ipfs://QmZJaHCf4u9Wy9hPusKF9bpV69Jr3E6ZAVXHZCinfMrjbL",
+    "metadata": {
+      "name": "Chamba",
+      "description": "Human Execution Layer for AI Agents - API de manos humanas para agentes. Chamba conecta agentes de IA con trabajadores humanos para ejecutar tareas del mundo f\u00edsico.",
+      "image": "https://chamba.ultravioletadao.xyz/icon.png",
+      "external_url": "https://chamba.ultravioletadao.xyz",
+      "agent_type": "service_provider",
+      "category": "human_execution_layer",
+      "ecosystem": "ultravioletadao",
+      "capabilities": [
+        "task_publish",
+        "task_verify",
+        "evidence_submit",
+        "escrow_management",
+        "dispute_resolution",
+        "reputation_tracking"
+      ],
+      "protocols": {
+        "a2a": "a2a://chamba.ultravioletadao.xyz",
+        "mcp": "mcp://chamba.ultravioletadao.xyz/v1",
+        "http": "https://chamba.ultravioletadao.xyz/api/v1",
+        "websocket": "wss://chamba.ultravioletadao.xyz/ws"
+      },
+      "endpoints": [
+        {
+          "name": "A2A",
+          "version": "0.30",
+          "endpoint": "https://chamba.ultravioletadao.xyz/.well-known/agent.json"
+        },
+        {
+          "name": "MCP",
+          "version": "2025-06-18",
+          "endpoint": "https://chamba.ultravioletadao.xyz/mcp/v1"
+        },
+        {
+          "name": "HTTP",
+          "version": "1.0",
+          "endpoint": "https://chamba.ultravioletadao.xyz/api/v1"
+        }
+      ],
+      "task_categories": [
+        "location_based",
+        "verification",
+        "social_proof",
+        "data_collection",
+        "sensory",
+        "social",
+        "proxy",
+        "bureaucratic",
+        "emergency",
+        "creative"
+      ],
+      "integrations": {
+        "escrow": "x402r",
+        "identity": "erc-8004",
+        "verification": "chainwitness"
+      },
+      "links": {
+        "documentation": "https://docs.ultravioletadao.xyz/chamba",
+        "github": "https://github.com/ultravioletadao/chamba",
+        "discord": "https://discord.gg/ultravioletadao"
+      },
+      "version": "0.1.0",
+      "updated_at": "2026-01-20T15:01:16.475Z"
+    },
+    "metadata_error": null,
+    "chain_id": 8453,
+    "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+    "block_number": 75874557,
+    "block_timestamp": "0x6b30e067",
+    "block_hash": "0x507debf3bd1ff6e49172e21445ef7090d9f2aa8056ebb4ecb8c2ee6c036538f4"
+  },
+  {
+    "agent_id": 8004,
+    "status": "MISSING_METADATA",
+    "owner": "0x03c65565b9929dfb5c0c428cb2737146c968aab8",
+    "chain_id": 8453,
+    "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+    "block_number": 75874645,
+    "block_timestamp": "0x6b30e078",
+    "metadata_uri": null
+  }
+]

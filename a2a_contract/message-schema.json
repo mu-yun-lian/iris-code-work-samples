@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/a2a-message-v1.json",
+  "title": "Agent-to-agent message",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["message_id", "task_id", "from_agent", "to_agent", "intent", "state_version", "timestamp", "capabilities", "payload"],
+  "properties": {
+    "message_id": {"type": "string", "minLength": 1},
+    "idempotency_key": {"type": "string", "minLength": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "from_agent": {"type": "string", "minLength": 1},
+    "to_agent": {"type": "string", "minLength": 1},
+    "intent": {"type": "string", "enum": ["request", "response", "error", "event"]},
+    "state_version": {"type": "integer", "minimum": 0},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "capabilities": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "payload": {"type": "object"}
+  }
+}
